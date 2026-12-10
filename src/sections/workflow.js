@@ -12,26 +12,29 @@ const data = [
     id: 1,
     title: 'First Step:',
     text:
-      "Bend the Our Arch Wing Insert on the fold line to resemble a taco.",
+      "Begin by removing the sock liner from your athletic shoe. (Make sure that it is clean and dry) Then position the Our Arch Wing™ on the liner with the heel extension close to the center of the heel and the fold line running aling the instep as shown. (Use a pen to outline the arch area on the sock liner to preserve the postion)",
+    align: 'left',
   },
   {
     id: 2,
     title: 'Second Step:',
     text:
-      "Place Insert in the shoe along the inside wall. The Insert should be folded up along-side the wall. The indicating letter R/L should be facing upwards.",
+      "Now use the safety pin to loosen the backing on the double adhesive provided. Stick it to the underside of the arch area and adhere it to the sock liner following your outline.",
+    align: 'left',
   },
   {
     id: 3,
     title: 'Third Step:',
     text:
-      'Use the insole material provided to add more cushioning inside of the shoe, but the included insole is not required.',
+      "Lastly, bend the Our Arch Wing™ aling the fold line and slide the liner back into your shoe. Note: The Our Arch Wing™ insert will take on the shape of your food after one use. It's best to being use with a lace up shoe.",
+    align: 'left',
   },
-  {
-    id: 4,
-    title: 'How it should look:',
-    text:
-      'The Insert should sit flush in your shoe.',
-  },
+  // {
+  //   id: 4,
+  //   title: 'How it should look:',
+  //   text:
+  //     'The Insert should sit flush in your shoe.',
+  // },
 ];
 
 export default function WorkFlow() {
@@ -39,7 +42,7 @@ export default function WorkFlow() {
     <section sx={styles.workflow} id="workflow">
       <Container>
         <SectionHeader
-          slogan="How to install the Our Arch Wing Insert:"
+          slogan="How to install the Our Arch Wing™ Insert:"
           title="Installation in three easy steps"
           isWhite={true}
         />
@@ -98,22 +101,24 @@ const styles = {
       null,
       'repeat(2,1fr)',
       null,
-      'repeat(4,1fr)',
+      'repeat(3,1fr)',
     ],
+    maxWidth: '1200px',
+    mx: 'auto',
   },
   card: {
     display: 'flex',
     flexDirection: 'column',
     position: 'relative',
-    textAlign: ['center', null, 'left'],
+    textAlign: 'center',
     width: ['100%', '80%', '100%'],
-    mx: ['auto'],
+    mx: 'auto',
     px: [4, null, null, 0],
     '&::before': {
       position: 'absolute',
       content: '""',
       top: 0,
-      left: [0, null, null, null, null, 72, null, 90],
+      right: -130,
       backgroundRepeat: `no-repeat`,
       backgroundPosition: 'center center',
       width: 215,
@@ -143,7 +148,7 @@ const styles = {
     display: 'flex',
     alignItems: 'center',
     mb: [5, null, null, null, null, 6],
-    mx: ['auto', null, 0],
+    mx: 'auto',
     fontSize: [6, null, 7, null, null, '30px'],
     fontWeight: 700,
     justifyContent: 'center',

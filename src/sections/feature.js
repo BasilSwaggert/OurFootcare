@@ -12,35 +12,35 @@ import Support from 'assets/feature/email-mail-svgrepo-com.svg';
 const data = [
   {
     id: 1,
-    imgSrc: Performance,
+    // imgSrc: Performance,
     altText: 'Features of Our Arch Pad',
     title: 'Reversible',
     text:
-      "It's reversible - it can be used in either right or left shoe. IMPORTANT: Letters R/L faces upwards",
+      "It is interchangeable.  It can be used in either right or left shoe. IMPORTANT: (Letters R/L faces upward)",
   },
   {
     id: 2,
-    imgSrc: Partnership,
-    altText: 'Get in Contact to Try It Out',
-    title: 'Reduce Arch Collapse',
+    // imgSrc: Partnership,
+    altText: 'Cost',
+    title: 'Lower Cost',
     text:
-      'Our Arch Wing has a high instep flange for more keystone support, to reduce arch collapse.',
+      'Lower cost than traditional orthotics',
   },
   {
     id: 3,
-    imgSrc: Subscription,
-    altText: 'Learn about our Story',
-    title: 'Greater Comfort',
+    // imgSrc: Subscription,
+    altText: 'Construction',
+    title: 'Construction',
     text:
-      'The heel extension reaches the full length of the arch, thus allowing greater comfort through the day.',
+      'Lightweight EVA construction, making them easy to maintain and replace',
   },
   {
     id: 4,
-    imgSrc: Support,
-    altText: 'What People are Saying',
-    title: 'Contact Us',
+    // imgSrc: Support,
+    altText: 'Prescription',
+    title: 'Coverage',
     text:
-      'Let us know your story at OurFootcareProject@gmail.com',
+      'No prescription required',
   },
 ];
 
@@ -50,7 +50,7 @@ export default function Feature() {
      <Container>
        <SectionHeader
         slogan="Innovative Inserts"
-        title="Unique Features of Our Arch Wing Insert:"
+        title="Introducing the Our Arch Wing™ Insert:"
        />
        <Grid sx={styles.grid}>
          {data.map((item) => (

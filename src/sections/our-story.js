@@ -11,11 +11,7 @@ export default function Banner() {
           <Heading as="h1" variant="heroPrimary">
             Our Foot-Care Project
           </Heading>
-          <Text as="p" variant="heroSecondary">
-            Our Foot-Care Project is a humanitarian organization meant to help
-            people who are experiencing painful feet due to overuse walk without
-            pain again
-          </Text>
+          
         </Box>
         <Box sx={styles.contentBox}>
           <TextFeature
@@ -32,11 +28,11 @@ export default function Banner() {
 }
 
 const data = {
-  subTitle: "Introduction",
-  title: "My interest in helping people walk goes back to my childhood.",
+  // subTitle: "Our Story",
+  title: "Our Story.",
   description: (
     <div>
-      My interest in helping people with disabilities began at a young age after seeing
+      My interest helping people with disabilities began at a young age after seeing
       pictures of crippled children in a magazine.
       <br></br>
       <br></br>
@@ -73,7 +69,7 @@ relieve discomfort and help them walk. The Arch Wing insert is a result of that
 experience and Our Footcare Project is our purpose.
       <br></br>
       <br></br>
-      OFP founder: SuzAnn
+      OFP founder: S. Clare
       <br></br>
       Cofounder: S. Jones
       <br></br>

@@ -9,7 +9,7 @@ export default [
   },
   {
     path: 'pricing',
-    label: 'Features of Our Arch Wing',
+    label: 'Features of Our Arch Wing™',
   },
   {
     path: 'workflow',

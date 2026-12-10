@@ -14,7 +14,7 @@ export default function Banner() {
             Our Footcare Project
           </Heading>
           <Text as="p" variant="heroSecondary">
-            Purpose and Mission: To address the footcare necessities for people in the community with limited or no health insurance by providing a low-cost shoe insert designed to add arch support and comfort for individuals experiencing foot discomfort associated with overuse.
+            Our Footcare Project exists to improve mobility for individuals experiencing foot discomfort associated with overuse, by partnering with our community to provide a low-cost shoe insert for people who may not otherwise have access to footcare solutions.
           </Text>
         </Box>
         <Box sx={styles.banner.imageBox}>
