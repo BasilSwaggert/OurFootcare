@@ -9,10 +9,10 @@ import BannerImg from 'assets/OurFootCareLogo.jpg';
 const data = [
   {
     id: 1,
-    altText: 'Features of Our Arch Pad',
-    title: 'Are you experiencing foot pain such as arch pain, heel pain, or aching tired feet?',
+    altText: 'Features of Our Arch Wing™',
+    title: 'Are you experiencing foot discomfort?',
     text:
-      'Our Arch Wing DIY inserts may help.',
+      'Our Arch Wing™ DIY inserts may help.',
   },
   {
     id: 2,
@@ -24,16 +24,16 @@ const data = [
   {
     id: 3,
     altText: 'Learn about our Story',
-    title: "Don't have health insurance and would like to see a doctor, but can't afford it?",
+    title: "Don't have coverage and would like to see a doctor, but can't afford it?",
     text:
-      'Try Our Arch Wing DIY kit first to see if it may help.',
+      'Try Our Arch Wing™ DIY kit first to see if it may help.',
   },
   {
     id: 4,
     altText: 'See what people have to say',
-    title: 'How do I Try Our Arch Wing Inserts?',
+    title: 'How do I Try Our Arch Wing™ Inserts?',
     text:
-      'Email us at OurFootcareProject@gmail.com with your story.',
+      'Email us at OurFootcareProject@gmail.com with your request.',
   },
 ];
 
@@ -60,7 +60,7 @@ export default function KeyFeature() {
        </Grid>
      </Container>
           <Box sx={styles.banner.imageBox}>
-          <Image src={BannerImg} alt='banner'/>
+          {/* <Image src={BannerImg} alt='banner'/> */}
           
           
 
